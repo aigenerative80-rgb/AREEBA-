@@ -118,6 +118,25 @@ h1 {
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
+.gallery-grid {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 20px;
+}
+
+.gallery-card {
+  background: rgba(15, 39, 27, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.gallery-card p {
+  margin: 18px 0 0;
+  color: var(--muted);
+}
+
 .card {
   background: rgba(18, 52, 35, 0.9);
   border: 1px solid rgba(255, 255, 255, 0.08);
